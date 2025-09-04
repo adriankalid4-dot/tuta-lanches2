@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Redirecionando...</title>
+    <meta http-equiv="refresh" content="0;url=login.html">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+        window.location.href = "login.html";
+    </script>
+    <style>
+        /* Exemplo de CSS responsivo */
+        body {
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+        }
+
+        @media (max-width: 600px) { /* Celular */
+            body {
+                font-size: 14px;
+            }
+        }
+
+        @media (min-width: 601px) and (max-width: 1024px) { /* Tablet */
+            body {
+                font-size: 15px;
+            }
+        }
+
+        @media (min-width: 1025px) { /* Notebook/desktop */
+            body {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p>Redirecionando para a página de login...</p>
+</body>
+</html>
